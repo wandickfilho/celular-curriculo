@@ -1,0 +1,127 @@
+    <!DOCTYPE html>
+    <html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Desafio 005</title>
+        <link rel="stylesheet" href="style.css">
+        <style>
+            body { background-color: black; }
+        </style>
+    </head>
+
+    <body>
+
+        <!-- Relógio -->
+        <div id="clock"></div>
+
+        <!-- Camada preta clara -->
+        <div class="overlay"></div>
+
+        <!-- CELULAR + APPS -->
+        <div class="phone-apps">
+
+            <img src="img/moldura-celular-blue.png" class="celular">
+
+            <img src="img/linkedin.png" class="linkedin-app" onclick="abrirTela('linkedin-screen')">
+            <img src="img/instagram-img.png" class="instagram-app" onclick="abrirTela('instagram-screen')">
+            <img src="img/github-img.png" class="github-app"onclick="abrirTela('github-screen')">
+            <img src="img/WhatsApp_icon.png" class="whatsapp-app" onclick="abrirTela('whatsapp-screen')">
+            <img src="img/clima-app.png" class="clima-app" onclick="abrirTela('clima-screen')">
+            <img src="img/projects_icon.png" class="projects-app" onclick="abrirTela('projects-screen')">
+            <img src="img/curriculo-contato.png" class="curriculo-app" onclick="abrirTela('curriculo-contato-screen')">
+            <img src="img/user-interface.png" class="ui-app" onclick="abrirTela('user-interface-screen')">
+        
+            <!-- TELA: CLIMA -->
+    <div id="clima-screen" class="screen hidden">
+        <button class="back-btn" onclick="fecharTelas()"><img src="img/seta.png" alt="" class="setinha"></button>
+        <h1>Clima</h1>
+        <p>Informações sobre o clima aqui...</p>
+    </div>
+
+    <!-- TELA: WHATSAPP -->
+    <div id="whatsapp-screen" class="screen hidden">
+        <!-- Botão de voltar -->
+        <button class="back-btn" onclick="fecharTelas()">
+            <img src="img/seta.png" alt="" class="setinha">
+        </button>
+
+        <!-- Título -->
+        <h1 style="color: #25D366;font-size: 24px;">Whatsapp</h1>
+
+        <!-- Nome do contato -->
+        <h1 class="contato-whatsapp" onclick="abrirTela('contato-screen')">Meu Contato!</h1>
+
+        <!-- Foto do perfil -->
+        <img src="img/profile-whatsapp.png" alt="Foto do contato" class="foto-perfil-whatsapp">
+        
+    </div>
+    <!-- Tela do meu contato do Whatsapp -->
+    <div id="contato-screen" class="screen hidden">
+            <button class="back-btn" onclick="fecharTelas()">
+                    <img src="img/seta.png" alt="" class="setinha">
+                        <img src="img/shared_qr_code.png" alt="" class="qrcode-contato-whats">
+            </button>
+        </div>
+
+    <!-- TELA: INSTAGRAM -->
+    <div id="instagram-screen" class="screen hidden">
+        <button class="back-btn" onclick="fecharTelas()"><img src="img/seta.png" alt="" class="setinha"></button>
+        <a href ="https://www.instagram.com/wandickfilho/"  alt="" class="qrcode-contato" target="_blank"><img src="img/qr-code-insta.png"alt="" class="qrcode-contato-insta"> </a>
+        <img src="img/foto_perfil.jpg" alt="" class="perfil-insta">
+        <img src="img/moldura-storie.png" alt="" class="moldura-insta">
+
+        <img src="img/foto_perfil.jpg" alt="" class="perfil-insta-up">
+        <img src="img/logo-insta.png" alt="" class="logo-insta">
+        <img src="img/lupa-insta.png" alt="" class="lupa-pesquisar-insta">
+        <img src="img/direct-insta.png" alt="" class="direct-insta">
+        <img src="img/reels-insta.png" alt="" class="reels-insta">
+        <img src="img/home-insta.png" alt="" class="home-insta">
+        <img src="img/seta_insta.png" alt="" class="seta-insta">
+        <h1 style="color: white;font-size: 20px;" class="texto-qr">Escaneie Ou clique no Qr Code!</h1>
+        <h1 style="color: white;font-size: 18px;" class="my-name-link">@wandickfilho</h1>
+        
+    </div>
+
+    <!-- TELA: GITHUB PROJETOS -->
+    <div id="github-screen" class="screen hidden">
+        <button class="back-btn" onclick="fecharTelas()"><img src="img/seta.png" alt="" class="setinha"></button>
+    </div>
+    <!-- TELA: PERFIL -->
+
+    <div id="user-interface-screen" class="screen hidden">
+        <button class="back-btn" onclick="fecharTelas()"><img src="img/seta.png" alt="" class="setinha"></button>
+    </div>
+    <!-- TELA: PROJETOS -->
+
+    <div id="projects-screen" class="screen hidden">
+        <button class="back-btn" onclick="fecharTelas()"><img src="img/seta.png" alt="" class="setinha"></button>
+    </div>
+    <!-- TELA: CURRICULO -->
+
+    <div id="curriculo-contato-screen" class="screen hidden">
+        <button class="back-btn" onclick="fecharTelas()"><img src="img/seta.png" alt="" class="setinha"></button>
+    </div>
+    <!-- TELA: LINKEDIN -->
+
+    <div id="linkedin-screen" class="screen hidden">
+        <button class="back-btn" onclick="fecharTelas()"><img src="img/seta.png" alt="" class="setinha"></button>
+        <img src="img/icones-linkedin.png" alt="" class="linkedin-icons">
+        <img src="img/logo-linkedin.png" alt="" class="linkedin-logo">
+        <img src="img/l1-linkedin.png" alt="" class="l1-linkedin">
+        <h1 style="color: white;font-size: 22px;" class="txt-l1">Sobre</h1>
+        <h2 style="color: white;font-size: 15px;" class="txt-l2">Estou cursando meu segundo período de ciência da computação na UEPB. 
+        Tive experiência no ramo em atividades extracurriculares durante o ensino médio com robótica durante 2 anos.</h2>
+        <img src="img/foto-perfil-linkedin.jpg" alt="" class="perfil-linkedin">
+        <h1 class="contato-linkedin" onclick="abrirTela('contato-screen-linkedin')">Conheça me no Linkedin!</h1>
+    </div>
+    <div id="contato-screen-linkedin" class="screen hidden">
+            <button class="back-btn" id=""linkedin-screen" class="screen hidden">
+                    <img src="img/seta.png" alt="" class="setinha">
+                        <a href ="https://www.linkedin.com/in/wandickfilho"  alt="" target="_blank"><img src="img/qr-linkedin.png"alt="" class="linkedin-qr"></a>
+            </button>
+        </div>
+        </div>
+    <script src="script.js"></script>
+    </body>
+    </html>

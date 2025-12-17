@@ -1,0 +1,263 @@
+/* ============================
+   CONFIGURAÇÕES GERAIS
+============================ */
+body {
+    margin: 0;
+    height: 100vh;
+    background: #000;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ============================
+   CONTAINER DO CELULAR
+============================ */
+.phone-apps {
+    opacity: 1;
+    transform: none;
+}
+
+.celular {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 400px;
+    height: 900px;
+    z-index: 1;
+}
+
+/* ============================
+   RELÓGIO
+============================ */
+#clock {
+    position: absolute;
+    top: 70px;
+    left: 30%;
+    transform: translateX(-50%);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 22px;
+    color: #fff;
+    z-index: 4;
+}
+
+/* ============================
+   APLICATIVOS NA TELA
+============================ */
+.linkedin-app,
+.github-app,
+.instagram-app,
+.whatsapp-app,
+.clima-app,
+.projects-app,
+.curriculo-app,
+.ui-app {
+    position: absolute;
+    cursor: pointer;
+    width: 50px;
+    height: 50px;
+    z-index: 5;
+}
+
+/* organização por linha */
+.instagram-app { top: 760px; left: 90px; }
+.github-app    { top: 760px; left: 180px; }
+.linkedin-app  { top: 760px; left: 260px; }
+
+.projects-app  { top: 150px; left: 90px; }
+.clima-app     { top: 150px; left: 180px; }
+.whatsapp-app  { top: 150px; left: 260px; width: 55px; height: 55px; }
+
+.curriculo-app { top: 230px; left: 260px; }
+.ui-app        { top: 230px; left: 180px; }
+
+/* ============================
+   TELAS INTERNAS DO APP
+============================ */
+.screen {
+    position: absolute;
+    background: rgba(0, 0, 0, 0.99);
+    top: 35px;
+    left: 35.5px;
+    width: 290px;
+    height: 790px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    color: white;
+    padding: 20px;
+    z-index: 1000;
+    border-radius: 45px;
+}
+
+/* telas internas prioritárias */
+.config-screen,
+.contato-screen {
+    position: fixed;
+    background: rgba(0, 0, 0, 0.99);
+    top: 35px;
+    left: 100px;
+    width: 290px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    color: white;
+    padding: 20px;
+    z-index: 1001;
+    border-radius: 45px;
+}
+
+/* ocultar telas */
+.hidden {
+    display: none;
+}
+
+/* ============================
+   ELEMENTOS DO WHATSAPP
+============================ */
+.back-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.setinha {
+    position: absolute;
+    left: 20px;
+    top: 10px;
+    width: 25px;
+    height: 25px;
+    transform: rotate(180deg);
+}
+
+.config {
+    position: absolute;
+    left: 280px;
+    top: 12px;
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+}
+
+.contato-whatsapp {
+    position: absolute;
+    top: 151px;
+    left: 50px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.foto-perfil-whatsapp {
+    position: absolute;
+    top: 155px;
+    left: 10px;
+    width: 35px;
+    height: 35px;
+}
+.qrcode-contato-whats {
+    position: absolute;
+    top: 130px;
+    left: 5px;
+    width: 330px;
+    height: 500px;
+    z-index: 1002;
+    border-radius: 45px;
+    cursor: pointer;
+}
+
+/* "itens" do instagram(interface) */
+.qrcode-contato-insta {
+    position: absolute;
+    top: 260px;
+    left: 5px;
+    width: 320px;
+    height: 320px;
+    z-index: 1002;
+    border-radius: 45px;
+    cursor: pointer;
+}
+.perfil-insta {position: absolute; top: 776px; left: 280px;width: 35px; height: 35px; border-radius: 50px;}
+
+.perfil-insta-up {position: absolute; top: 80px; left: 10px;width: 36px; height: 36px; border-radius: 50px;}
+
+.moldura-insta {position: absolute; top: 73px; left: 4px;width: 50px; height: 50px; border-radius: 50px;}
+
+.lupa-pesquisar-insta {position: absolute; top: 780px; left: 220px;width: 25px; height: 25px; }
+
+.direct-insta {position: absolute; top: 783px; left: 155px;width: 20px; height: 20px; }
+
+.logo-insta{position: absolute; top: -30px; left: 70px;width: 200px; height: 150px;}
+
+.reels-insta {position: absolute;  top: 783px; left: 90px;width: 20px; height: 20px; }
+
+.home-insta {position: absolute; top: 780px; left: 20px;width: 25px; height: 25px; }
+
+.seta-insta {position: absolute; top: 200px;left: 200px;width:50px;height: 50px;transform: rotate(270deg);}
+
+.texto-qr {position: absolute;font-weight: 200;font-family: 'Roboto', sans-serif;width:180px;height: 200px; top: 182px;left: 25px;}
+
+.my-name-link {position: absolute;font-weight: 200;font-family: 'Roboto', sans-serif;width:180px;height: 200px; top: 720px;left: 20px;} 
+
+.screen {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.35s ease-out, transform 0.35s ease-out;
+}
+
+/* quando aparece */
+.screen.show {
+    top: 35px;
+    left: 35.5px;
+    width: 290px;
+    height: 790px;
+    opacity: 1;
+    transform: translateY(0px);
+}
+
+/* quando some */
+
+.screen.hide-anim {
+    top: 35px;
+    left: 35.5px;
+    width: 290px;
+    height: 790px;
+    opacity: 0;
+    transform: translateY(0px);
+}
+
+
+
+/*Logo Linkedin */
+.linkedin-icons{position: absolute; top: 690px; left: 4px;width: 320px; height: 200px;}
+.linkedin-logo{position: absolute; top: 45px; left: 280px;width: 50px; height: 50px;}
+.l1-linkedin{position: absolute; top: 210px; left: 4px;width: 300px; height: 50px;}
+.txt-l1{position: absolute;font-weight: 200;font-family: "Segoe UI", Arial, sans-serif;width:180px;height: 200px; top: 270px;left: 12px;}
+.txt-l2{position: absolute;font-weight: 200;font-family: "Segoe UI", Arial, sans-serif;width:280px;height: 200px; top: 320px;left: 12px;}
+.perfil-linkedin{position: absolute; top: 95px; left: 4px;width: 100px; height: 100px;border-radius: 50px;}
+.linkedin-qr{position: absolute;top: 460px;left: 65px;width: 200px;height: 200px;z-index: 1002;border-radius: 0px;cursor: pointer;}
+
+
+.contato-linkedin {position: absolute;top: 550px;left: 50px;font-size: 18px;cursor: pointer;}
+.contato-screen-linkedin {
+    position: fixed;
+    background: rgba(0, 0, 0, 0.99);
+    top: 35px;
+    left: 100px;
+    width: 290px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    color: white;
+    padding: 20px;
+    z-index: 1001;
+    border-radius: 45px;
+}
